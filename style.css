@@ -1,0 +1,42 @@
+#body{
+    
+    animation-iteration-count: infinite;
+    animation-duration: 1s;
+    flex-direction: column;
+    margin: 0;
+}
+
+#le_button{
+    border-radius: 30px;
+    padding: 1em;
+    border: solid black 3px;
+    background-color: light;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-duration: 1s;
+}
+
+#le_button:hover{
+    background-color: black;
+    color: white;
+}
+
+@keyframes anim{
+    0% {background-color: red;}
+    20% {background-color: orange;}
+    40% {background-color: yellow;}
+    60% {background-color: green;}
+    80% {background-color: blue;}
+    100% {background-color: purple;}
+}
+
+#img{
+    
+    background-size: contain;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
